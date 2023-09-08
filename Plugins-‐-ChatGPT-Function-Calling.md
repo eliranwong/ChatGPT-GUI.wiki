@@ -71,3 +71,9 @@ config.chatGPTApiAvailableFunctions["get_current_weather"] = get_current_weather
 ```
 
 You may unzip the file "plugins/testing_function_calling.zip" in our latest code to test this example.
+
+Running the example gets the following result:
+
+> What's the weather like in Boston?
+
+> The current weather in Boston, MA is 72°F and sunny. It is also windy.
