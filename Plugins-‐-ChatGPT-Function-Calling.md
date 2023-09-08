@@ -18,7 +18,17 @@ Remarks: Enable this feature disables streaming response.  That is, with functio
 
 # Write a plugin with function calling
 
-We modified the official example at https://platform.openai.com/docs/guides/gpt/function-calling to write a ChatGPT-GUI plugin.
+Write a plugin to modify config.chatGPTApiFunctionSignatures and config.chatGPTApiAvailableFunctions to work with function calling.
+
+We modified the official example at https://platform.openai.com/docs/guides/gpt/function-calling as an example to write a ChatGPT-GUI plugin that work with ChatGPT function calling.
+
+In this example,
+
+There are two essential elements:
+
+1. Write a function signature and add to config.chatGPTApiFunctionSignatures
+
+2. Write a function and add to config.chatGPTApiAvailableFunctions
 
 ```
 import config, json
@@ -59,3 +69,5 @@ config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["get_current_weather"] = get_current_weather
 
 ```
+
+You may unzip the file "plugins/testing_function_calling.zip" in our latest code to test this example.
