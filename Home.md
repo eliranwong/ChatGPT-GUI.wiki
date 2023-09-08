@@ -4,6 +4,8 @@
 
 A Qt-based graphical user interface application for ChatGPT API.  Both ChatGPT-3 and ChatGPT-4 are supported.
 
+Repository: https://github.com/eliranwong/ChatGPT-GUI
+
 Developer: Eliran Wong
 
 <img width="1243" alt="screenshot" src="https://user-images.githubusercontent.com/25262722/227805265-bd26c0c9-9c6a-4e4d-83c9-3e27ea3d3c7e.png">
