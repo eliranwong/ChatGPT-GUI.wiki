@@ -26,4 +26,4 @@
 
 * Auto Scroll - enable / disable auto-scrolling as response is displayed as streamed
 
-* Run Python Script Globally - 
+* Run Python Script Globally - user can run entered text or selected text as a python script; enable this option to run your script in global scope, which allow persistent changes; be careful when you enable this option
