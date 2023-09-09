@@ -106,6 +106,10 @@ Graphical User Interface
 
 > https://github.com/eliranwong/ChatGPT-GUI/wiki/UI-%E2%80%90-Graphical-User-Interface
 
+Application Menu
+
+> https://github.com/eliranwong/ChatGPT-GUI/wiki/UI-%E2%80%90-Application-Menu
+
 Chat Settings
 
 > https://github.com/eliranwong/ChatGPT-GUI/wiki/UI-%E2%80%90-Chat-Settings
