@@ -96,6 +96,10 @@ For macOS, Linux, ChromeOS users
 2) Click the "[Settings](https://github.com/eliranwong/ChatGPT-GUI#chat-settings)" button to enter your own OpenAI API key
 3) Enter your message and click the "Send" button, to start a conversation
 
+# App Update
+
+> Read https://github.com/eliranwong/ChatGPT-GUI/wiki/App-Update
+
 # User Interface
 
 Graphical User Interface
