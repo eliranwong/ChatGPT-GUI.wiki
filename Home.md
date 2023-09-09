@@ -74,6 +74,8 @@ With "ChatGPT-GUI", users can:
 
 * oranize chat history into different separate database files
 
+* easily switch between databases for different purposes
+
 * enter message with voice-typing
 
 * use OpenAI image model to generate images
