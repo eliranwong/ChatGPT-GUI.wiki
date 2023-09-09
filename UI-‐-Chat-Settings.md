@@ -1,6 +1,6 @@
 # Chat Settings
 
-![chat_settings](https://user-images.githubusercontent.com/25262722/228059589-5d897e87-88bc-4f6b-b95f-59951d931b3f.png)
+![latest_setting_dialog](https://github.com/eliranwong/ChatGPT-GUI/assets/25262722/98c93a75-3ca1-445b-8686-fe9f0ded3dae)
 
 * OpenAI API Key - enter your OpenAI key
 
