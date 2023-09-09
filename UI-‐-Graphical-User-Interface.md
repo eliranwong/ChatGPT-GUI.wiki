@@ -20,7 +20,7 @@ On the right, from top to bottom:
 
 * \+ / - button - toggle multiline user input for message entry
 
-* chat or image - this determines whether the message to sent to generate a chat response or an image.
+* chat / image / browser / python / system - generate chat response / generate image / send to web browser / execute as a python script / run as a system command
 
 * content view - display conversation content
 
