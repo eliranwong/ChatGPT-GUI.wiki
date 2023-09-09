@@ -62,7 +62,7 @@ With "ChatGPT-GUI", users can:
 
 * use python plugins, to automate tasks, add predefined context, or to process ChatGPT responses before they are displayed
 
-* use python plugins with newly added ChatGPT feature 'function calling', to allow extensive integration and enhance functionalities
+* support ChatGPT newly added feature '[function calling](https://platform.openai.com/docs/guides/gpt/function-calling)' with plugins, to allow extensive integration and enhance functionalities
 
 * edit, print and save conversations
 
