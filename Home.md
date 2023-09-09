@@ -62,6 +62,8 @@ With "ChatGPT-GUI", users can:
 
 * use python plugins, to automate tasks, add predefined context, or to process ChatGPT responses before they are displayed
 
+* use python plugins with newly added ChatGPT feature 'function calling', to allow extensive integration and enhance functionalities
+
 * edit, print and save conversations
 
 * save conversations for offline use
@@ -80,7 +82,25 @@ With "ChatGPT-GUI", users can:
 
 * choose to use regular expression for search and replace
 
-# Setup
+* run system command or execute python script directly
+
+# Quick Setup
+
+Run in terminal:
+
+> git clone https://github.com/eliranwong/ChatGPT-GUI.git
+
+For Windows users, double-click file "setup.bat", located in directory ChatGPT-GUI
+
+For non-Windows users, run:
+
+> cd ChatGPT-GUI
+
+> chmod +x setup.sh
+
+> ./setup.sh
+
+# Full Setup
 
 For Windows users:
 
