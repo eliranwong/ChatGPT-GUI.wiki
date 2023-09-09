@@ -70,9 +70,9 @@ config.chatGPTApiAvailableFunctions["get_current_weather"] = get_current_weather
 
 ```
 
-You may unzip the file "plugins/testing_function_calling.zip" in our latest code to test this example.
+You may enable 'testing_function_calling' in the plugin menu to test this example.
 
-Running the example gets the following result:
+Example:
 
 > What's the weather like in Boston?
 
