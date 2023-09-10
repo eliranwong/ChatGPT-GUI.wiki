@@ -48,7 +48,7 @@ ChatGPT web version is available at: https://chat.openai.com/chat
 
 With "ChatGPT-GUI", users can:
 
-* include latest internet search results in ChatGPT responses
+* [include latest internet search results](https://github.com/eliranwong/ChatGPT-GUI/wiki/Include-Latest-Internet-Search-Results) in ChatGPT responses
 
 * enter multiline-message
 
