@@ -1,4 +1,4 @@
-# Include Latest Internet Search Results
+# Integrate Latest Internet Search Results
 
 OpenAI ChatGPT is currently limited to data up until September 2021.  Therefore, ChatGPT itself does not have access to real-time information.
 
@@ -14,6 +14,8 @@ Steps:
 
 <img width="531" alt="chat_settings" src="https://github.com/eliranwong/ChatGPT-GUI/assets/25262722/aafa783c-dffd-4237-8473-abb0013e5aeb">
 
-4. Make sure you have "include google searches" checked in plugins menu
+4. Make sure you have "integrate google searches" checked in plugins menu
 
-<img width="207" alt="include_google_searches" src="https://github.com/eliranwong/ChatGPT-GUI/assets/25262722/0139f0e4-c2c8-4fa2-9a49-84b511ba2f28">
+<img width="225" alt="integrate_google_searches" src="https://github.com/eliranwong/ChatGPT-GUI/assets/25262722/4d5e94bd-860e-4908-970c-5087cb7e20e7">
+
+
