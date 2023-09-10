@@ -20,9 +20,7 @@
 
 * Apply Context in - 'First Input Only' or 'All Inputs'
 
-* Latest Online Search Results - check to include; uncheck to exclude
-
-* Maximum Onine Search Results - specify the maximum number of online search results to be included
+* Maximum Onine Search Results - specify the maximum number of online search results to be included; read https://github.com/eliranwong/ChatGPT-GUI/wiki/Integrate-Latest-Internet-Search-Results
 
 * Auto Scroll - enable / disable auto-scrolling as response is displayed as streamed
 
