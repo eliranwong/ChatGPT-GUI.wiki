@@ -78,6 +78,8 @@ Example:
 
 > The current weather in Boston, MA is 72°F and sunny. It is also windy.
 
+# Plugin to Integrate Google Searches
+
 We also created a plugin to integrate Google search results into ChatGPT responses:
 
 ```
@@ -118,4 +120,4 @@ config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["get_internet_info"] = get_internet_info
 ```
 
-https://github.com/eliranwong/ChatGPT-GUI/wiki/Include-Latest-Internet-Search-Results
+Read more at https://github.com/eliranwong/ChatGPT-GUI/wiki/Include-Latest-Internet-Search-Results
