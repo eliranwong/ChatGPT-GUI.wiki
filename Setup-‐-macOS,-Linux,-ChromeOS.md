@@ -12,7 +12,7 @@ Run in terminal:
 
 > source venv/bin/activate
 
-> pip3 install PySide6 openai tiktoken gtts pyqtdarktheme duckduckgo-search googlesearch-python
+> pip3 install PySide6 openai==0.28.1 tiktoken gtts pyqtdarktheme duckduckgo-search googlesearch-python
 
 Install 'pocketsphinx' to support voice-typing [optional]:
 
